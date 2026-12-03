@@ -1,2 +1,8 @@
-# tpl-open-science
-Analyse de courbes de croissance bactérienne 
+# Courbes de croissance bactérienne
+## Objectif
+## Description des données 
+(DO600,mesure horaire pendant 12h)
+## Nom
+mokaddem kheira 
+## Licence
+MIT License
